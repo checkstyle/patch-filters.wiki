@@ -3,8 +3,9 @@ Welcome to the patch-filters wiki!
 
 How to make release:
 
+`VERSION="1.4.0"`
+
 ```
-VERSION="1.1.0"
 mvn versions:set -DnewVersion=$VERSION-SNAPSHOT && mvn versions:commit
 git add pom.xml && git commit -m "config: update to $VERSION-SNAPSHOT" && git push
 mvn -e -Pgpg release:prepare 
